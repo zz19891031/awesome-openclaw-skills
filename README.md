@@ -776,6 +776,7 @@ See below for skills to try! 🦞
 | [**Openssl**](./skills/openssl) | `openssl` | Generate secure random strings, passwords, and cryptographic tokens using OpenSSL. Use when creating passwords, API keys, secrets, or any secure random data. | [53](https://www.clawhub.com/Asleep123/openssl) |
 | [**Kraken**](./skills/kraken) | `kraken` | Query Kraken crypto account balances, portfolio, trades, and staking positions. | [52](https://www.clawhub.com/TheSethRose/kraken) |
 | [**Bags**](./skills/bags) | `bags` | Bags - The Solana launchpad for humans and AI agents. Authenticate, manage wallets, claim fees, trade tokens, and launch tokens for yourself, other agents, or humans. | [50](https://www.clawhub.com/ramyodev/bags) |
+| [**ecom-price-monitor**](./skills/ecom-price-monitor) | `ecom-price-monitor` | 抖音商品自动盯价，降价微信推送。每小时自动检查，价格变化实时通知，免费5个任务。 | [296](https://www.skillhub.cn/skill/ecom-price-monitor) |
 
 ## Smart Home & Devices
 
